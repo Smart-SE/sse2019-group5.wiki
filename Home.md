@@ -19,3 +19,7 @@ Welcome to the sse2019-group5 wiki!
 ## 栄養素の情報
 * 主な栄養素の一日あたりの食事摂取基準
 https://www.otsuka.co.jp/cmt/column/column01/
+
+## template of bootstrap
+- [template layout sample]
+   
