@@ -7,18 +7,13 @@ Welcome to the sse2019-group5 wiki!
 
 ## チーム役割
 
-* フロントエンド
-  * 
-  * 
-  
-* バックエンド
-  * 
-  * 
-  * 
+* プロダクトオーナー
+  * 富田さん
 
 ## 栄養素の情報
+
 * 主な栄養素の一日あたりの食事摂取基準
-https://www.otsuka.co.jp/cmt/column/column01/
+  * https://www.otsuka.co.jp/cmt/column/column01/
 
 ## template of bootstrap
 - [[1906-template-layout-sample]]
