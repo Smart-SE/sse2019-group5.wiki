@@ -17,3 +17,6 @@ Welcome to the sse2019-group5 wiki!
 
 ## template of bootstrap
 - [[1906-template-layout-sample]]
+- template installation
+
+    + https://github.com/Smart-SE/sse2019-group5/blob/master/docs/1906-bootstrap-template-install.md
