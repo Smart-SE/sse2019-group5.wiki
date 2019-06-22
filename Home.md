@@ -21,5 +21,5 @@ Welcome to the sse2019-group5 wiki!
 https://www.otsuka.co.jp/cmt/column/column01/
 
 ## template of bootstrap
-- [template layout sample]
+- [[template layout sample]]
    
