@@ -15,7 +15,12 @@ Welcome to the sse2019-group5 wiki!
 * 主な栄養素の一日あたりの食事摂取基準
   * https://www.otsuka.co.jp/cmt/column/column01/
 
-## template of bootstrap
+## bootstrap 
+
+* Getting started
+  * https://getbootstrap.jp/docs/4.2/getting-started/introduction/
+
+### template of bootstrap
 - [[1906-template-layout-sample]]
 - template installation
 
